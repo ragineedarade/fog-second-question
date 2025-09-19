@@ -1,0 +1,93 @@
+.scanner-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  background-color: #000000;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #111111;
+  padding: 8px;
+
+  background-color: #0d0d0d;
+}
+
+.row {
+  display: flex;
+  gap: 2px;
+}
+
+.cell {
+  width: 25px;
+  height: 25px;
+  background-color: #d8cfcf;
+  border: 1px solid #222;
+  transition: background-color 0.1s ease-in-out;
+}
+
+/* Color classes for the different waves */
+.cell-dark {
+  background-color: #111;
+  border-color: #222;
+}
+
+/* Green Wave */
+.cell-green-light {
+  background-color: #004d00;
+  border-color: #008000;
+}
+.cell-green-medium {
+  background-color: #006600;
+  border-color: #00b300;
+}
+.cell-green-bright {
+  background-color: #009900;
+  border-color: #00e600;
+}
+.cell-green-super-bright {
+  background-color: #009900; /* Same as the bright class */
+  border-color: #00e600; /* Same as the bright class */
+  box-shadow: 0 0 10px #33ff33, 0 0 20px #0c8d0c; /* The glow effect */
+}
+
+/* Blue Wave */
+.cell-blue-light {
+  background-color: #00004d;
+  border-color: #000080;
+}
+.cell-blue-medium {
+  background-color: #000066;
+  border-color: #0000b3;
+}
+.cell-blue-bright {
+  background-color: #000099;
+  border-color: #0000e6;
+}
+.cell-blue-super-bright {
+  background-color: #000099; /* Same as the bright class */
+  border-color: #0000e6;
+  box-shadow: 0 0 10px #3333ff, 0 0 20px #4444e0;
+}
+
+/* Purple Wave */
+.cell-purple-light {
+  background-color: #4d004d;
+  border-color: #800080;
+}
+.cell-purple-medium {
+  background-color: #660066;
+  border-color: #b300b3;
+}
+.cell-purple-bright {
+  background-color: #990099;
+  border-color: #e600e6;
+}
+.cell-purple-super-bright {
+  background-color: #990099; /* Same as the bright class */
+  border-color: #e600e6;
+  box-shadow: 0 0 10px #3f043f, 0 0 20px #a40ea4;
+}
